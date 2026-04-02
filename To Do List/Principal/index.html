@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>To Do List</title>
+    <link rel="icon" type="image/x-icon" href="./favicon/favicon.jpg">
+</head>
+<body>
+    <section class="head">
+        <div class="logo">
+            <h1>To-Do List</h1>
+            <img src="asset/logo.png" alt="to do list logo">
+        </div>
+
+        <div class="user">
+            <button type="button" id="add">ADD A TASK</button>
+                <div class="formulaire">
+                <form id="connexion">
+
+                    <label for="titre">Titre:</label>
+                    <input type="text" id="titre" name="titre" required><br> 
+
+                    <label for="sous-titre">Sous-Titre:</label>
+                    <input type="text" id="sous-titre" name="sous-titre" ><br> 
+
+                    <label for="message">Tache:</label>
+                    <textarea id="message" name="message" placeholder="Entrez la tache" ></textarea><br>
+
+                    <label for="email">email:</label>
+                    <input type="email" id="email" name="email" ><br> 
+
+                    <label for="date-ajout">Date d'ajout:</label>
+                    <input type="date" id="date-ajout" name="date-ajout" ><br> 
+
+                    <label for="date-limite">Date limite:</label>
+                    <input type="date" id="date-limite" name="date-limite" ><br> 
+
+                    <label for="completer">Complétée:</label>
+                    <select id="completer" name="completer">
+                        <option value="non-complété">Non-Complété</option>
+                        <option value="complété">Complété</option>
+                    </select><br>
+
+                    <input type="submit" id="ajout" value="Ajouter la tache">
+
+		        </form>
+            </div>
+
+            <i class="fa-duotone fa-solid fa-user"></i>
+        </div>
+    </section>
+
+    <h2>WELCOME ! What are we doing today?</h2>
+
+    <section class="task-list">
+        <!-- Task items will go here -->
+        <div class="task-item">
+            <ul id="list-container">
+                <!--<li class="checked">Sample Task 1</li>
+                <li>Sample Task 2</li>
+                <li>Sample Task 3</li>-->
+            </ul>
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+    <footer>
+        <p>© 2024 To-Do List App. All rights reserved.</p>
+    </footer>
+</html>
